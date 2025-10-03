@@ -1,0 +1,51 @@
+{
+  "tripName": "newYearsTrip",
+  "travelers": [
+    {
+      "name": "Indiana Jones",
+      "contact": {
+        "email": "noSnakes@piramide.com",
+        "phone": "323-523-1254"
+      }
+    },
+    {
+      "name": "marionRavenwood",
+      "contact": {
+        "email": "likesRubies@goldDigger.com",
+        "phone": "727-222-5247"
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "location": "rioDeJaneiroBR",
+      "arrivalDate": "12/30/25",
+      "departureDate": "01/10/26",
+      "activities": [
+        { "name": "sugarLoaf", "time": "3:00pm" },
+        { "name": "christTheRedeemerStatue", "time": "5:00pm" },
+        { "name": "leblonBeach", "time": "10:00am" }
+      ]
+    },
+    {
+      "location": "sydneyAU",
+      "arrivalDate": "12/30/26",
+      "departureDate": "01/10/27",
+      "activities": [
+        { "name": "bondiBeach", "time": "10:00am" },
+        { "name": "sidneyHarbour", "time": "4:00pm" },
+        { "name": "operaHouse", "time": "5:00pm" }
+      ]
+    },
+    {
+      "location": "tokyoJP",
+      "arrivalDate": "12/30/27",
+      "departureDate": "01/10/28",
+      "activities": [
+        { "name": "mountFuji", "time": "10:00am" },
+        { "name": "lakeKawaguchiko", "time": "4:00pm" },
+        { "name": "imperialPalace", "time": "5:00pm" }
+      ]
+    }
+  ]
+}
